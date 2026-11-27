@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="Illustration of one financial need leading to four loan routes: personal, business, home and loan against property, each shown with a simple icon">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1b1b"/><stop offset="1" stop-color="#2a0f15"/></linearGradient></defs>
+<rect width="1200" height="520" rx="28" fill="url(#bg)"/>
+<circle cx="1090" cy="70" r="170" fill="#E9103B" opacity=".08"/><circle cx="100" cy="490" r="120" fill="#E9103B" opacity=".06"/>
+<text x="60" y="78" fill="#F8F6F4" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700">Different needs, different loans</text>
+<text x="60" y="110" fill="#F8F6F4" opacity=".7" font-family="Arial,Helvetica,sans-serif" font-size="18">Match the loan to the purpose, then check eligibility, cost and repayment capacity.</text>
+<g><circle cx="170" cy="300" r="64" fill="#E9103B"/><text x="170" y="296" text-anchor="middle" fill="#F8F6F4" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">Your</text><text x="170" y="322" text-anchor="middle" fill="#F8F6F4" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">need</text></g>
+<g stroke="#F8F6F4" stroke-width="3" opacity=".55" fill="none"><path d="M234 300 C320 300 330 190 420 190"/><path d="M234 300 C320 300 330 270 420 270"/><path d="M234 300 C320 300 330 350 420 350"/><path d="M234 300 C320 300 330 430 420 430"/></g>
+<g font-family="Arial,Helvetica,sans-serif" fill="#F8F6F4">
+<rect x="420" y="160" width="360" height="60" rx="14" opacity=".95"/><text x="450" y="198" fill="#1b1b1b" font-size="22" font-weight="700">Personal loan</text><circle cx="745" cy="190" r="10" fill="#E9103B"/>
+<rect x="420" y="240" width="360" height="60" rx="14" opacity=".95"/><text x="450" y="278" fill="#1b1b1b" font-size="22" font-weight="700">Business loan</text><rect x="735" y="180" width="0" height="0"/><rect x="733" y="260" width="24" height="20" rx="3" fill="#E9103B"/>
+<rect x="420" y="320" width="360" height="60" rx="14" opacity=".95"/><text x="450" y="358" fill="#1b1b1b" font-size="22" font-weight="700">Home loan</text><path d="M733 360 L745 346 L757 360 Z" fill="#E9103B"/><rect x="738" y="360" width="14" height="12" fill="#E9103B"/>
+<rect x="420" y="400" width="360" height="60" rx="14" opacity=".95"/><text x="450" y="438" fill="#1b1b1b" font-size="22" font-weight="700">Loan against property</text><circle cx="745" cy="430" r="10" fill="none" stroke="#E9103B" stroke-width="5"/>
+<text x="840" y="200" font-size="17" opacity=".75">Unsecured, for personal needs</text>
+<text x="840" y="280" font-size="17" opacity=".75">Working capital, stock, machinery</text>
+<text x="840" y="360" font-size="17" opacity=".75">Buy or build a home</text>
+<text x="840" y="440" font-size="17" opacity=".75">Secured on a property you own</text></g>
+<text x="60" y="495" fill="#F8F6F4" opacity=".55" font-family="Arial,Helvetica,sans-serif" font-size="14">Bankfin Advisory is not a lender. The lender decides approval, amount, rate and terms.</text>
+</svg>

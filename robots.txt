@@ -1,0 +1,14 @@
+# Bankfin Advisory — robots.txt
+# All search engines and AI search/answer crawlers may crawl the public site.
+# Googlebot (Google Search incl. AI Overviews/AI Mode), Bingbot (Bing + Microsoft Copilot),
+# OAI-SearchBot (ChatGPT search), PerplexityBot (Perplexity) and others are covered by the * group.
+# Note: Google-Extended controls Gemini training/grounding only and does not affect Google Search.
+# To opt out of AI *training* crawlers while staying in search, add groups such as:
+#   User-agent: GPTBot
+#   Disallow: /
+
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+Sitemap: https://bankfinadvisory.com/sitemap.xml
